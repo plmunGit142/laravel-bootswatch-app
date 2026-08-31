@@ -38,4 +38,4 @@ match your chosen theme effortlessly.</p>
 <!-- Mandatory Bootstrap JS Bundle from Part 1 -->
 <script src="{{ asset('js/bootstrap.bundle.min.js') }}"></script>
 </body>
-</html>
+</html>_
